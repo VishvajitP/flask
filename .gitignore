@@ -17,3 +17,5 @@ htmlcov
 .coverage
 .coverage.*
 *,cover
+config.bat
+node_modules
