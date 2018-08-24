@@ -1,5 +1,4 @@
 .DS_Store
-.env
 .flaskenv
 *.pyc
 *.pyo
@@ -21,3 +20,5 @@ htmlcov/
 .coverage
 .coverage.*
 *,cover
+config.bat
+node_modules
